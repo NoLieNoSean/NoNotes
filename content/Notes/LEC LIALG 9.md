@@ -11,7 +11,7 @@ P2: true
 ---
 # Jordan-Chevalley decomposition
 
-> [!Definition]
+> [!Definition] Semisimple endomorphism
 > Let $F$ be a field, $\overline{F}$ be its algebraic closure. Let $V$ be a finite dimensional vector space over $F$. An element $x\in \text{End}(V)$ is said to be **semisimple** if the roots of the minimal polynomial of $x$ over $F$ in $\overline{F}$ are distinct. 
 
 > [!Proposition]
@@ -37,7 +37,7 @@ P2: true
 
 > [!Proposition] Jordan-Chevalley
 > Let $F$ be an algebraically closed field. Let $V$ be a finite dimensional vector space over $F$. Let $x\in \text{End}(V)$. Then we have
-> 1. There is a unique pair $x_{s}, x_{n}$ of commuting endomorphisms of $V$ such that $x_{s}$ is semisimple and $x_{n}$ is nilpotent and $x=x_{s}+x_{n}$. 
+> 1. There is a unique pair $x_{s}, x_{n}$ of *commuting* endomorphisms of $V$ such that $x_{s}$ is semisimple and $x_{n}$ is nilpotent and $x=x_{s}+x_{n}$. 
 > 2. There are polynomials $p(T), q(T)\in F[T]$ without constant terms such that $p(x)=x_{s}$ and $q(x)=x_{n}$. In particular, both $x_{s}$ and $x_{n}$ commute with each endomorphism of $V$ commuting with $x$. 
 > 3. Let $A\subseteq B$ be two vector subspaces of $V$ such that $x(B)\subseteq A$. Then we have $x_{s}(B)\subseteq A$ and $x_{n}(B)\subseteq A$. 
 > 
@@ -135,17 +135,7 @@ P2: true
 
 ---
 
-Let $A$ be an $F$-algebra. [[LEC LIALG 2#Lie algebras of derivations|Recall]] that $\mathrm{Der}(A)$ is a Lie subalgebra pf $\mathfrak{gl}(A)$. 
 
-> [!Lemma]
-> Let $\mathfrak{A}$ be an $F$-algebra. Let $\delta\in \mathrm{Der}(\mathfrak{A})\subseteq \mathfrak{gl}(\mathfrak{A})=\text{End}(\mathfrak{A})$. Let $\delta=\delta_{s}+\delta_{n}$ be the J-C decomposition of $\delta$ in $\text{End}(\mathfrak{A})$. Then we have $\delta_{s}, \delta_{n}\in \mathrm{Der}(\mathfrak{A})$. 
-> 
-> > [!Proof]-
-> > 
-> > Show that $\mathfrak{A}_{a}\mathfrak{A}_{b}\subseteq \mathfrak{A}_{a+b}$. 
-> 
-
-^eea5fe
 
 
 > [!Lemma]

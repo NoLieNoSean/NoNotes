@@ -5,7 +5,7 @@ time: 11:50
 tags:
   - GGT
   - Lecture
-desc: Quasi Isometries I
+desc: Quasi Isometries, some invariants
 ---
 # Quasi-isometries
 
@@ -23,15 +23,4 @@ Let $\varphi:\Gamma_{1}\to\Gamma_{2}$ be a homomorphism between finitely generat
 
 ---
 
-# The ends of a space
 
-[!Lemma]
-Let $X$ be a proper geodesic space and let $k> 0$. Let $r_{1}$ and $r_{2}$ be proper rays in $X$. Let $\mathcal{G}_{x_{0}}(X)$ denote the set of geodesic rays issuing from $x_{0}\in X$. Then:
-
-
-[!Theorem]
-Let $\Gamma$ be a finitely generated group. 
-1. $\Gamma$ has $0, 1, 2$, or infinitely many ends. 
-2. $\Gamma$ has $0$ ends iff it is finite. 
-3. $\Gamma$ has $2$ ends iff it contains $\mathbb{Z}$ as a subgroup of finite index. 
-4. $\text{ends}(\Gamma)$ is compact. If it is infinite then it is uncountable and each of its points is an accumulation point. 

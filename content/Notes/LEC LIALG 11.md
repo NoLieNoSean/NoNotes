@@ -11,14 +11,12 @@ P1: true
 # Killing form
 
 > [!Definition] Killing form
-> Let $L$ be any Lie algebra. Define $K:L\times L\to F$, the **killing form** of $L$,  by $K(x, y)=\mathrm{Tr}(\text{ad}(x)\text{ad}(y))$ for all $x, y\in L$. 
+> 1. Let $L$ be any Lie algebra. Define $K:L\times L\to F$, the **killing form** of $L$,  by $K(x, y)=\mathrm{Tr}(\text{ad}(x)\text{ad}(y))$ for all $x, y\in L$. 
+> 2. We say that the Killing form is **nondegenerate** if its radical $\text{rad}(K)=\{ x\in L : K(x, y)=0 \forall y\in L\}$ is zero. Because the Killing form is associative, its radical is more than just a subspace: it is an *ideal*. 
 
 > [!Proposition]
-> 1. $K$ is a symmetric bilinear form. 
-> 2. $K$ is associative, i.e., $K([xy], z)=K(x, [yz])$.
-
-
-We say that the Killing form is nondegenerate if its radical $\text{rad}(K)=\{ x\in L : K(x, y)=0 \forall y\in L\}$ is zero. Because the Killing form is associative, its radical is more than just a subspace: it is an *ideal*. 
+> 2. $K$ is a symmetric bilinear form. 
+> 3. $K$ is associative, i.e., $K([xy], z)=K(x, [yz])$.
 
 > [!Lemma]
 > Let $L$ be a Lie algebra over $F$. Let $I$ be an ideal of $L$. Then the restriction of the killing form $K$ of $L$ to $I$ is the killing form $K_{I}$ of $I$. 
@@ -32,9 +30,6 @@ We say that the Killing form is nondegenerate if its radical $\text{rad}(K)=\{ x
 > > 
 > > Let $x, y\in I$ be arbitrary. Take $V=L$, $W=I$, $T=\text{ad}(x)\text{ad}(y)$. Then we have $T(V)\subseteq W$. By step 1, ...
 > 
-
-
----
 
 > [!Theorem] Criterion for semisimplicity
 > Let $F$ be an algebraically closed field of characteristic zero. Let $L$ be a Lie algebra over $F$. Then $L$ is [[LEC LIALG 4#^e90d23|semisimple]] iff the killing form of $L$ is nondegenerate. 
@@ -53,15 +48,16 @@ We say that the Killing form is nondegenerate if its radical $\text{rad}(K)=\{ x
 > > 
 > > ...
 
+^9b6615
 
 > [!Theorem]
 > Let $F$ be an algebraically closed field of characteristic zero. Let $L$ be a semisimple Lie algebra over $F$. Then we have the following:
-> 1. $L$ is the direct sum $\bigoplus_{j=1}^{k}I_{j}$ (as Lie algebras) of finitely many nonabelian simple ideals $I_{1}, \dots, I_{k}$. 
-> 2. Any ideal $I\subseteq L$ is of the form $I=\bigoplus_{j\in A}I_{j}$ for some $A\subseteq[k]$. 
-> 3. Any simple ideal of $L$ is equal to $I_{j}$ for some $1\leqslant j\leqslant k$. 
-> 4. The decomposition in (1) is unique. 
-> 5. The restriction of the killing form of $L$ to $I_{j}$ is $K_{I_{j}}$ for every $1\leqslant j\leqslant k$. 
-> 6. $L=[LL]$, and all ideals and homomorphic images of $L$ are semisimple.
+> 4. $L$ is the direct sum $\bigoplus_{j=1}^{k}I_{j}$ (as Lie algebras) of finitely many nonabelian simple ideals $I_{1}, \dots, I_{k}$. 
+> 5. Any ideal $I\subseteq L$ is of the form $I=\bigoplus_{j\in A}I_{j}$ for some $A\subseteq[k]$. 
+> 6. Any simple ideal of $L$ is equal to $I_{j}$ for some $1\leqslant j\leqslant k$. 
+> 7. The decomposition in (1) is unique. 
+> 8. The restriction of the killing form of $L$ to $I_{j}$ is $K_{I_{j}}$ for every $1\leqslant j\leqslant k$. 
+> 9. $L=[LL]$, and all ideals and homomorphic images of $L$ are semisimple.
 > 
 > > [!Proof]-
 > > $(1)$ Let $I$ be an ideal of $L$. Define $I^{\perp}=\{ x\in L :K(x, y)=0 \forall y\in I\}$. Since $K$ is bilinear and $I$ is a a vector subspace of $L$, $I^{\perp}$ is a vector subspace of $L$. Further, by associativity of $K$, $I^{\perp}$ is an ideal of $L$. By definition of $I^{\perp}$, $K(x, y)=0$ for all $x, y\in I\cap I^{\perp}$. Let $S=I\cap I^{\perp}$. Then $S$ is an deal of$L$. Further, $K(x, y)=0$ for all $x\in S$ and $y\in[SS]$. Also, since $S$ is an ideal of $L$, $K_{S}(x, y)=K(x, y)$ for all $x\in S$ and $y\in S$. In particular, $K_{S}(x, y)=K(x, y)=0$ for all $x\in S$ and $y\in[SS]$. Thus, $\mathrm{Tr}(\text{ad}_{S}(x)\text{ad}_{S}(y))=0$ for all $x\in S$ and $y\in[ SS]$. By a corollary of Cartan's criterion, $S$ is solvable. Since $L$ is semisimple, $S=0$.

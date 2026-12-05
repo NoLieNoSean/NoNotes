@@ -5,7 +5,7 @@ time: 14:19
 tags:
   - Lecture
   - LIALG
-desc: L-modules
+desc: L-modules and representations
 P1: true
 ---
 # L-modules
@@ -67,7 +67,7 @@ Note that $f\in \text{Hom}(V, W)$ is a $L$-module homomorphism iff $xf=0$ for al
 ---
 # Irreducible modules
 
-> [!Definition]
+> [!Definition] Irreducible module
 > An $L$-module $V$ is called **irreducible** if it has precisely two $L$-submodules (itself and $0$). In particular, we do not regard a zero dimensional vector space as an irreducible $L$-module. 
 
 ^72fd39
@@ -92,10 +92,10 @@ $L$ is itself an $L$-module (for the adjoint representation). An $L$-submodule i
 
 ^e5ed2b
 
-> [!Definition]
-> $V$ is called **completely irreducible** if $V$ is a direct sum of irreducible $L$-submodules.
+> [!Definition] Complete reducibility
+> An $L$-module $V$ is called **completely reducible** if $V$ is a direct sum of irreducible $L$-submodules.
 
-Irreducibility implies complete reducibility. 
+Funnily enough, an irreducible module is completely reducible. 
 
 > [!Exercise]
 > $V$ is completely reducible iff each $L$-submodule $W$ of $V$ has a complement $W'$ (an $L$-submodule such that $V=W\oplus W'$). 

@@ -27,7 +27,7 @@ $$
 This is called the **Jacobi equation**. 
 
 > [!Definition] Jacobi field
-> A vector field $J\in \mathfrak{X}(\gamma)$ satisfying the Jacobi equation is called a **Jacobi field** along $\gamma$. 
+> A vector field $J\in \mathfrak{X}(\gamma)$ satisfying the Jacobi equation is called a **Jacobi field** along $\gamma$. Write $\mathfrak J(\gamma)$ for the vector space of Jacobi fields along $\gamma$.
 
 > [!Theorem] Existence and uniqueness of Jacobi fields
 > Let $a\in I$, $p=\gamma(a)$. For all $v, w\in T_{p}M$, there exists a unique Jacobi field $J\in \mathfrak{X}(\gamma)$ such that
@@ -80,6 +80,17 @@ This is called the **Jacobi equation**.
 > 
 
 ^53eed3
+
+> [!Remark]
+> As a consequence of [[#^53eed3]], the map
+> $$\begin{aligned} \Phi:\mathfrak J(\gamma)&\longrightarrow T_{\gamma(0)}M\oplus T_{\gamma(0)}M,\\ J&\longmapsto (J(0),D_tJ(0)) \end{aligned}$$
+> is a linear isomorphism. Consequently,
+> $$
+> \dim\mathfrak J(\gamma)=2n.
+> $$
+> 
+
+^6b2816
 
 > [!Theorem] Characterization by geodesic variations
 > Let $J\in \mathfrak{X}(\gamma)$. Then, $J$ is a Jacobi field iff $J$ is a variation field of a variation of $\gamma$ through geodesics. 
@@ -135,9 +146,24 @@ This is called the **Jacobi equation**.
 > > 
 > 
 
----
+> [!Remark]
+> Suppose $J$ is a Jacobi field with
+> $$J(0)=0,\qquad D_tJ(0)=w.$$
+> Set $p=\gamma(0)$, $v=\gamma'(0)$. In the construction above, take
+> $$\sigma(s)=p,\qquad V(s)=v+sw.$$
+> The corresponding variation is
+> $$\Gamma(s,t)=\exp_p(t(v+sw)).$$
+> Differentiating with respect to $s$,
+> $$\boxed{ J(t)=d(\exp_p)_{tv}(tw). }$$
+> In normal coordinates at $p$, this can be written as
+> $$J(t)=t w^i \varphi_{i}|_{\gamma(t)}.$$
+> 
 
-# Algebraic curvature tensors
+^e25aed
+
+---
+# Curvature
+## Algebraic curvature tensors
 
 Let $A$ be a finite dimensional real vector space. Consider $(0, 4)$-tensors $T\in \bigotimes^{4}A^{*}$ satisfying the curvature symmetries ([[LEC DGT 17#^68a42f]], [[LEC DGT 17#^15df4a]]):
 $$
@@ -155,17 +181,115 @@ Such tensors are called **algebraic curvature tensors**. Denote their space by $
 > $$
 > for every linearly independent $v, w\in A$. Then, $T_{1}=T_{2}$. 
 
+^d54585
+
 ^487a97
+## Ricci and scalar curvature
 
----
+> [!Definition] Ricci curvature
+> The **Ricci curvature** $\text{Ric}_{p}:T_{p}M\times T_{p}M\to \mathbb{R}$ is the trace of the curvature operator:
+> $$
+> \operatorname{Ric}_p(v,w) := \operatorname{tr}\bigl(u\mapsto R_p(u,v)w\bigr). 
+> $$
+> 
 
-# Sectional curvature agrees with Gaussian curvature for exponential surfaces
+^8471ce
+
+> [!Remark]
+> If $\{e_i\}_{i=1}^n$ is an orthonormal basis of $T_pM$, this becomes
+> $$\boxed{ \operatorname{Ric}_p(v,w) = \sum_{i=1}^n \langle R_p(e_i,v)w,e_i\rangle = \sum_{i=1}^n \text{Rm}_p(e_i,v,w,e_i). }$$
+> The curvature symmetries imply that
+> $$\operatorname{Ric}_p(v,w)=\operatorname{Ric}_p(w,v).$$
+> Thus, Ricci curvature is a symmetric $(0,2)$-tensor.
+
+Equivalently, we can define $\operatorname{Ric}^{\flat}_p:T_pM\to T_pM$ by currying the Ricci curvature tensor:
+$$
+\langle\operatorname{Ric}^{\flat}_p(v),w\rangle =\operatorname{Ric}_p(v,w).
+$$
+
+> [!Definition] Scalar curvature
+> The **scalar curvature** $S\in C^{\infty}(M)$ is the trace of the Ricci endomorphism:
+> $$S(p):=\operatorname{tr}(\operatorname{Ric}^{\flat}_p). $$
+> 
+
+> [!Remark]
+> In an orthonormal basis,
+> $$
+> \begin{aligned} 
+> S(p) &=\sum_{i=1}^{n} \langle \operatorname{Ric}^{\flat}_p(e_{i}), e_{i} \rangle \\
+> &=\sum_{i=1}^n\operatorname{Ric}_p(e_i,e_i)\\
+>  &=\sum_{i,j=1}^n \operatorname{Rm}_p(e_j,e_i,e_i,e_j). 
+> \end{aligned}
+> $$
+
+> [!Remark]
+> In local coordinates, we write
+> $$
+> \begin{align}
+> \text{Rm} & =R_{ijkl}\,dx^{i}\otimes dx^{j}\otimes dx^{k}\otimes dx^{l} \\
+> \text{Ric} & =R_{ij}\,dx^{i}\otimes dx^{j} \\
+> R_{ij} & =g^{il}R_{ijkl} \\
+> S & =g^{ij}R_{ij}.
+> \end{align}
+> $$
+> 
+
+
+
+## The special case of surfaces
+
+Suppose $\dim M=2$, and let $\{e_1,e_2\}$ be an orthonormal basis of $T_pM$.
+
+The scalar curvature is
+$$
+S(p)=\sum_{i,j=1}^2 \text{Rm}_p(e_i,e_j,e_j,e_i).
+$$
+The terms with $i=j$ vanish by antisymmetry. The remaining terms are equal by the curvature symmetries:
+$$
+\begin{aligned} S(p) &=\text{Rm}_p(e_1,e_2,e_2,e_1)\\ &\quad+\text{Rm}_p(e_2,e_1,e_1,e_2)\\ &=2\text{Rm}_p(e_1,e_2,e_2,e_1). \end{aligned}
+$$
+
+> [!Definition] Gaussian curvature
+> The **Gaussian curvature** $K\in C^{\infty}(M)$ is defined by
+> $$
+> K(p):=\frac12 S(p) =\text{Rm}_p(e_1,e_2,e_2,e_1).
+> $$
+> 
+
+Moreover, on a surface, the entire Riemann curvature tensor is determined by $K$:
+$$
+\boxed{ \text{Rm}(X,Y,Z,W) = K\bigl( \langle X,W\rangle\langle Y,Z\rangle - \langle X,Z\rangle\langle Y,W\rangle \bigr). }
+$$
+Note the similarity with the Gauss equation from [[LEC DGT 8#^bd8b5d]]. 
+
+Thus, in dimension two, specifying the Gaussian curvature completely specifies the Riemann curvature tensor.
+
+## Sectional curvature
+
+> [!Definition] Sectional curvature
+> For any 2-plane $\Pi = \operatorname{span}\{v, w\} \subset T_pM$, the **sectional curvature** is defined as:
+> $$
+> \sec_p(\Pi) := \frac{\text{Rm}_p(v, w, w, v)}{\langle v,v\rangle\langle w,w\rangle - \langle v,w\rangle^2}.
+> $$
+> 
+
+> [!Remark]
+> Using the Gauss equation, $\text{sec}_{p}(\Pi)$ can be expressed as
+> $$
+> \text{sec}_{p}(\Pi)=\frac{\langle \mathbb{I}(v, v), \mathbb{I}(w, w) \rangle - \lVert \mathbb{I}(v, w) \rVert }{\langle v, v \rangle \langle w, w \rangle -\langle v, w \rangle ^{2}}.
+> $$
+> 
+
+We have the following immediate result from [[#^d54585]]:
+
+> [!Proposition]
+> The sectional curvatures of all 2-planes in $T_{p}M$ determine the curvature tensor $\text{Rm}_{p}$. 
 
 Fix $p\in M$ and a two-dimensional plane $\Pi\subset T_pM$. Choose $\varepsilon>0$ small enough that $\exp_p:B_\varepsilon(0)\longrightarrow M$ is a diffeomorphism onto its image ([[LEC DGT 11#^77f863]]). Define
 $$S_\Pi:=\exp_p\bigl(\Pi\cap B_\varepsilon(0)\bigr).$$
 This is a two-dimensional surface in $M$, with $T_pS_\Pi=\Pi$. 
 
-> [!Proposition]
+> [!Proposition] Sectional curvature agrees with Gaussian curvature for exponential surfaces
 > Let $\overline{\text{Rm}}$ be the curvature tensor of $S_{\Pi}$. Then, for all $x, y, w, z\in T_{p}S_{\Pi}$, 
 > $$
 > \overline{\text{Rm}}_{p}(x, y, w, z)=\text{Rm}_{p}(x, y, w, z).
@@ -234,78 +358,78 @@ This is a two-dimensional surface in $M$, with $T_pS_\Pi=\Pi$.
 > > \overline{\text{Rm}}_p=\text{Rm}_p\quad\text{on }T_pS.
 > > $$
 
----
-# Ricci and scalar curvature
+### Manifolds of constant sectional curvature
 
-> [!Definition] Ricci curvature
-> The **Ricci curvature** $\text{Ric}_{p}:T_{p}M\times T_{p}M\to \mathbb{R}$ is the trace of the curvature operator:
+> [!Theorem]
+> If every two-dimensional plane $\Pi\subset T_pM$ has sectional curvature $c$, then
 > $$
-> \operatorname{Ric}_p(v,w) := \operatorname{tr}\bigl(u\mapsto R_p(u,v)w\bigr). 
-> $$
-> 
-
-^8471ce
-
-> [!Remark]
-> If $\{e_i\}_{i=1}^n$ is an orthonormal basis of $T_pM$, this becomes
-> $$\boxed{ \operatorname{Ric}_p(v,w) = \sum_{i=1}^n \langle R_p(e_i,v)w,e_i\rangle = \sum_{i=1}^n \text{Rm}_p(e_i,v,w,e_i). }$$
-> The curvature symmetries imply that
-> $$\operatorname{Ric}_p(v,w)=\operatorname{Ric}_p(w,v).$$
-> Thus, Ricci curvature is a symmetric $(0,2)$-tensor.
-
-Equivalently, we can define $\operatorname{Ric}^{\flat}_p:T_pM\to T_pM$ by currying the Ricci curvature tensor:
-$$
-\langle\operatorname{Ric}^{\flat}_p(v),w\rangle =\operatorname{Ric}_p(v,w).
-$$
-
-> [!Definition] Scalar curvature
-> The **scalar curvature** $S\in C^{\infty}(M)$ is the trace of the Ricci endomorphism:
-> $$S(p):=\operatorname{tr}(\operatorname{Ric}^{\flat}_p). $$
-> 
-
-> [!Remark]
-> In an orthonormal basis,
-> $$
-> \begin{aligned} 
-> S(p) &=\sum_{i=1}^{n} \langle \operatorname{Ric}^{\flat}_p(e_{i}), e_{i} \rangle \\
-> &=\sum_{i=1}^n\operatorname{Ric}_p(e_i,e_i)\\
->  &=\sum_{i,j=1}^n \operatorname{Rm}_p(e_j,e_i,e_i,e_j). 
-> \end{aligned}
-> $$
-
-> [!Remark]
-> In local coordinates, we write
-> $$
-> \begin{align}
-> \text{Rm} & =R_{ijkl}\,dx^{i}\otimes dx^{j}\otimes dx^{k}\otimes dx^{l} \\
-> \text{Ric} & =R_{ij}\,dx^{i}\otimes dx^{j} \\
-> R_{ij} & =g^{il}R_{ijkl} \\
-> S & =g^{ij}R_{ij}.
-> \end{align}
+> \text{Rm}_p(u,v,w,z) = c\left( \langle u,z\rangle\langle v,w\rangle - \langle u,w\rangle\langle v,z\rangle \right).
 > $$
 > 
+> > [!Proof]-
+> > 
+> > Consider the tensor
+> > $$
+> > T(u,v,w,z) = c\left( \langle u,z\rangle\langle v,w\rangle - \langle u,w\rangle\langle v,z\rangle \right).
+> > $$
+> > 
+> > This is an algebraic curvature tensor. For every orthonormal pair $e_1,e_2$, $T(e_1,e_2,e_2,e_1)=c$. 
+> > 
+> > Thus $T$ and $\text{Rm}_p$ have the same sectional curvatures. Since a curvature tensor is determined by its sectional curvatures,
+> > $$
+> > T=\text{Rm}_p.
+> > $$
 
 
----
-# The special case of surfaces
-
-Suppose $\dim M=2$, and let $\{e_1,e_2\}$ be an orthonormal basis of $T_pM$.
-
-The scalar curvature is
-$$S(p)=\sum_{i,j=1}^2 \text{Rm}_p(e_i,e_j,e_j,e_i).$$
-The terms with $i=j$ vanish by antisymmetry. The remaining terms are equal by the curvature symmetries:
-
-$$\begin{aligned} S(p) &=\text{Rm}_p(e_1,e_2,e_2,e_1)\\ &\quad+\text{Rm}_p(e_2,e_1,e_1,e_2)\\ &=2\text{Rm}_p(e_1,e_2,e_2,e_1). \end{aligned}$$
-
-> [!Definition] Gaussian curvature
-> The **Gaussian curvature** $K\in C^{\infty}(M)$ is defined by
+> [!Example]
+> Consider the sphere of radius $R$,
 > $$
-> K(p):=\frac12 S(p) =\text{Rm}_p(e_1,e_2,e_2,e_1).
+> S^n(R) = \left\{ (x^1,\ldots,x^{n+1})\in\mathbb R^{n+1}: \sum_{i=1}^{n+1}(x^i)^2=R^2 \right\}.
 > $$
+> At $a\in S^n(R)$, its second fundamental form is
+> $$\boxed{ II_a(u,v) = -\frac{1}{R^2}\langle u,v\rangle a. }$$
+> Using the Gauss equation,
 > 
+> $$\begin{aligned} Rm_a(u,v,w,z) ={}&\langle II_a(u,z),II_a(v,w)\rangle\\ &-\langle II_a(u,w),II_a(v,z)\rangle. \end{aligned}$$
+> Substituting the expression for $II$,
+> $$\begin{aligned} Rm_a(u,v,w,z) &=\frac{|a|^2}{R^4} \big( \langle u,z\rangle\langle v,w\rangle\\ &\qquad-\langle u,w\rangle\langle v,z\rangle \big). \end{aligned}$$
+> Since $|a|=R$,
+> $$\boxed{ Rm_a(u,v,w,z) = \frac{1}{R^2} \left( \langle u,z\rangle\langle v,w\rangle - \langle u,w\rangle\langle v,z\rangle \right). }$$
+> Hence the round sphere has constant sectional curvature
+> $$\boxed{K=\frac{1}{R^2}.}$$
 
-Moreover, on a surface, the entire Riemann curvature tensor is determined by $K$:
-$$\boxed{ \text{Rm}(X,Y,Z,W) = K\bigl( \langle X,W\rangle\langle Y,Z\rangle - \langle X,Z\rangle\langle Y,W\rangle \bigr). }$$
-Note the similarity with the Gauss equation from [[LEC DGT 8#^bd8b5d]]. 
 
-Thus, in dimension two, specifying the Gaussian curvature completely specifies the Riemann curvature tensor.
+> [!Example]
+> Let
+> $$S^n(R)=\{a\in\mathbb R^{n+1}:|a|^2=R^2\}.$$
+> We have
+> $$II_a(u,v)=(D_UV)_a^\perp,$$
+> where $U,V$ are local tangent vector fields on $S^n(R)$ with $U(a)=u$ and $V(a)=v$.
+> 
+> ### **Step 1. Identify the normal space**
+> 
+> Since the sphere is defined by $\langle a,a\rangle=R^2$, its tangent space at $a$ is
+> $$T_aS^n(R)=\{u\in\mathbb R^{n+1}:\langle u,a\rangle=0\}.$$
+> Thus the normal space is
+> $$(T_aS^n(R))^\perp=\operatorname{span}\{a\}.$$
+> Consequently, the normal component of any vector $X\in\mathbb R^{n+1}$ is
+> $$X^\perp=\frac{\langle X,a\rangle}{R^2}a.$$
+> 
+> ### **Step 2. Differentiate the tangency condition**
+> 
+> Since $V$ is tangent to the sphere at every point,
+> $$\langle V(a),a\rangle=0.$$
+> Differentiate this identity in the direction $u$:
+> $$D_u\langle V(a),a\rangle=0.$$
+> Using the product rule,
+> $$\langle D_uV,a\rangle+\langle V(a),u\rangle=0.$$
+> At the point $a$, we have $V(a)=v$. Therefore,
+> $$\boxed{\langle D_uV,a\rangle=-\langle u,v\rangle.}$$
+> 
+> ### **Step 3. Take the normal component**
+> 
+> By the normal projection formula,
+> $$\begin{aligned} II_a(u,v) &=(D_uV)^\perp\\ &=\frac{\langle D_uV,a\rangle}{R^2}a\\ &=-\frac{\langle u,v\rangle}{R^2}a. \end{aligned}$$
+> Hence
+> 
+> $$\boxed{ II_a(u,v)=-\frac{1}{R^2}\langle u,v\rangle a. }$$

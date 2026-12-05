@@ -7,7 +7,26 @@ tags:
   - Lecture
 desc: Representations of SL(2)
 ---
-Let $F$ be algebraically closed, $L=\mathfrak{sl}(2, F)$. Let $V$ be an arbitrary $L$-module. Since $h$ is semisimple, [[LEC LIALG 16#^3fde09]] implies that $h$ acts diagonally on $V$. This yields a decomposition of $V$ as a direct sum of eigenspaces $V_{\lambda}$. 
+Let $F$ be *algebraically closed*, $L=\mathfrak{sl}(2, F)$, whose standard basis consists of
+$$
+x=\begin{pmatrix}
+0 & 1 \\
+0 & 0
+\end{pmatrix}, \quad 
+y=\begin{pmatrix}
+0 & 0 \\
+1 & 0
+\end{pmatrix}, \quad 
+h=\begin{pmatrix}
+1 & 0 \\
+0 & -1
+\end{pmatrix}, 
+$$
+with $[hx]=2x$, $[hy]=-2y$, $[xy]=h$.
+
+---
+
+Let $V$ be an arbitrary $L$-module. Since $h$ is semisimple, [[LEC LIALG 16#^3fde09]] implies that $h$ acts diagonally on $V$. This yields a decomposition of $V$ as a direct sum of eigenspaces $V_{\lambda}$. 
 
 > [!Lemma]
 > If $v\in V_{\lambda}$, $xv\in V_{\lambda+2}$, $yv\in V_{\lambda-2}$.
@@ -37,8 +56,8 @@ Thanks to [[#^1abce9]].1, all the nonzero $v_{i}$ are linearly independent. Sinc
 2. Each weight $\mu$ occurs with multiplicity $1$.
 3. Since $V$ determines $\lambda$ uniquely, the maximal vector $v_{0}$ is the only possible one in $V$ (apart form nonzero scalar multiples). 
 
-> [!Theorem]
-> Let $V$ be an irreducible $L$ module for $L=\mathfrak{sl}(2, F)$. 
+> [!Theorem] Classification of $\mathfrak{sl}(2, F)$ representations, @humphreysIntroductionLieAlgebras1972 Thm. 7.2
+> Let $V$ be an [[LEC LIALG 13#^72fd39|irreducible]] $L$ module for $L=\mathfrak{sl}(2, F)$. 
 > 1. Relative to $h$, $V$ is the direct sum of weight spaces $V_{\lambda}$ for $\lambda=m, m-2, \dots, (-m-2), -m$ for $m=\dim V-1$ and $\dim V_{\lambda}=1$ for each $\lambda$.
 > 2. $V$ has (up to nonzero scalar multiples) a unique maximal vector, whose weight (called the highest weight of $V$) is $m$. 
 > 3. The action of $L$ on $V$ is given explicitly by [[#^1abce9]] if the basis is chosen in the prescribed fashion. In particular, there exists at most one irreducible $L$-module of each possible dimension $m+1$, $m\geqslant 0$. 

@@ -93,7 +93,7 @@ Observe that if $L$ is a Lie algebra over $F$ such that $[LL]$ is nilpotent, the
 
 ---
 
-> [!Theorem] Cartan
+> [!Theorem] Cartan, @humphreysIntroductionLieAlgebras1972 Thm. 4.3
 > Let $F$ be an algebraically closed field of characteristic zero. Let $V$ be a finite dimensional vector space over $F$. Let $L$ be a Lie subalgebra over $\mathfrak{gl}(V)$ such that $\mathrm{Tr}(xy)=0$ for all $x\in L$ and for all $y\in[LL]$. Then $L$ is solvable. 
 > 
 > > [!Proof]-

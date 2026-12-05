@@ -9,7 +9,7 @@ desc: Corollaries of Engel's theorem
 P1: true
 ---
 
-Recall that for a Linear Lie algebra $L$,
+Recall that for a linear Lie algebra $L$,
 $$
 L\text{ is nilpotent}\underset{\impliedby \forall x\in L}{\implies} x\in L\text{ is ad-nilpotent}\underset{\centernot\implies}{\impliedby} x\in L \text{ is nilpotent}
 $$

@@ -6,6 +6,7 @@ tags:
   - Lecture
   - GGT
 desc: Group actions on metric spaces
+P1: true
 ---
 
 # Proper actions

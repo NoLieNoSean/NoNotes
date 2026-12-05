@@ -256,6 +256,8 @@ P2: true
 > > If $x\in H_{0}$, $x=Py$ and $Px=PPy=Py=x$. Because $H_{0}^{\perp}=\text{Ran}(P)^{\perp}=\ker(P^{*})=\ker(P)$, $P(H_{0}^{\perp})=0$. Thus, $P=P_{H_{0}}$. 
 > 
 
+^71faab
+
 > [!Exercise]
 > Show that if $\lVert P_{H_{0}} x\rVert=\lVert x \rVert$, then $x\in H_{0}$. 
 

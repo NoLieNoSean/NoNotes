@@ -45,3 +45,6 @@ SORT date ASC
 # Assignments
 
 [[AS GANA1 1]]
+[[AS GANA1 2]]
+[[AS GANA1 misc]]
+

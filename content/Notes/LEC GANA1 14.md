@@ -255,4 +255,3 @@ We now restrict to complete inner product spaces.
 > > [!Proof]-
 > > 
 > > $\ker \phi$ is closed by the continuity of $\phi$. Consider $T: {X}/{\ker \phi }\to \mathbb{C}$,  $T(x + \ker \phi)= \phi(x)$. Clearly, $T$ is a vector space isomorphism. Since $\mathbb{C}$ is a finite dimensional $\mathbb{C}$-vector space, $T$ is immediately an isomorphism of topological vector spaces, too. 
-> 

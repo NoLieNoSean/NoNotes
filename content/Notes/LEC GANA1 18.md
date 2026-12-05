@@ -14,7 +14,7 @@ P2: true
 > [!Definition]
 > Given a measure space $(X, \mathcal{F}, \mu)$, $A \in \mathcal{F}$ is called an **atom** if $\mu(A)> 0$ and for every measurable $B \subseteq A$, $\mu (B)=0$ or $\mu(A \setminus B)=0$.
 
-Let $(X, \mathcal{F}, \mu)$ be a signed real measure space and let $\lvert \mu \rvert$ be the [[LEC GANA1 17#^b24e1f|total variation measure]] of $\mu$.
+Let $(X, \mathcal{F}, \mu)$ be a *signed real measure space* and let $\lvert \mu \rvert$ be the [[LEC GANA1 17#^b24e1f|total variation measure]] of $\mu$.
 
 > [!Claim]
 > For an atom $F$ in $(X, \mathcal{F}, \lvert \mu  \rvert)$, $|\mu|(F)< \infty$. 

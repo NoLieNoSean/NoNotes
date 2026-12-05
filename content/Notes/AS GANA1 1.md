@@ -78,3 +78,72 @@ and $\nu((1/n, \infty))< \infty$ for all $n$, we have that $\nu$ is $\sigma$-fin
 
 # Problem 6
 
+For each $n\in \mathbb{N}$, we have
+$$
+\bigcap_{k=1}^{\infty} \{ x\in[0, 1]:|f_{n}(x)|> k \}=\emptyset.
+$$
+Because $\lambda([0, 1])=1< \infty$, continuity of measure form above gives
+$$
+\lim_{ k \to \infty } \lambda(\{ x\in[0, 1]:|f_{n}(x)|> k \})= 0.
+$$
+Hence, for each $n\in \mathbb{N}$, there exists $M_{n}> 0$ such that
+$$
+\lambda(\{ x\in [0, 1]:|f_{n}(x)|> M_{n} \})<\frac{1}{2^{n}}.
+$$
+Define $c_{n}=nM_{n}$, and set
+$$
+\begin{align}
+E_{n} & =\{ x\in[0, 1]:|f_{n}(x)|> M_{n} \}=\left\{  x\in[0, 1]:\left|\frac{f_{n}(x)}{c_{n}}\right|>\frac{1}{n}  \right\}.
+\end{align}
+$$
+We now have
+$$
+\sum_{n=1}^{\infty} \lambda(E_{n})=\sum_{n=1}^{\infty} \frac{1}{2^{n}}=1< \infty.
+$$
+By the Borel-Cantelli lemma, $\lambda(\limsup_{n\to \infty}E_{n})=0$.
+
+Therefore, for every $x\in[0, 1]\setminus S$ where $\lambda(S)=0$, there exists $N(x)\in \mathbb{N}$ such that $x\not\in E_{n}$ for all $n\geqslant N(x)$, i.e., 
+$$
+\left| \frac{f_{n}(x)}{c_{n}} \right| \leqslant  \frac{1}{n}\quad \forall n\geqslant  N(x).
+$$
+
+---
+
+# Problem 7
+
+## Part i
+
+First, suppose $s=\sum_{i=1}^{k}a_{i}1_{A_{i}}$ is a simple function, with $1=a_{0}< a_{1}<\dots a_{k}$ and $A_{1}, \dots, A_{k}\in \mathcal{F}$ pairwise disjoint. Then, 
+$$
+\begin{align}
+\int_{o}^{\infty} \mu(\{ x:s(x)> t \}) \, dt & =\sum_{j=1}^{k} (a_{j}-a_{j-1})\sum_{i=j}^{k} \mu(A_{i}) \\
+ & =\sum_{j=1}^{k} a_{j}\mu(A_{j}) \\
+ & =\int_{X}s\,d\mu.
+\end{align}
+$$
+For general nonnegative measurable functions, we use the monotone convergence theorem. Let $\phi$ be measurable, and let $\{ s_{n} \}$ be an increasing sequence of simple functions such that $s_{n}\uparrow \phi$. For fixed $t> 0$, 
+$$
+\{ x\in X:\phi(x)> t \}=\bigcup_{n=1}^{\infty} \{ x\in X:s_{n}(x)> t \},
+$$
+so by continuity of measure form below, we have
+$$
+\mu \{ x\in X:s_{n}(x)> t \}\uparrow \mu \{ x\in X:\phi(x)> t \}.
+$$
+Thus, we can use the MCT twice to get
+$$
+\int_X \phi \, d\mu = \lim_{n \to \infty} \int_X s_n \, d\mu = \lim_{n \to \infty} \int_0^{\infty} \mu(\{x : s_n(x) > t\}) \, dt = \int_0^{\infty} \mu(\{x : \phi(x) > t\}) \, dt.
+$$
+
+## Part ii
+
+For $a> 0$, let $E_{a}:=\{ x\in X:\phi(x)> a \}$. We have the pointwise inequality
+$$
+a1_{E_{a}}\leqslant  \phi.
+$$
+Integrate both sides:
+$$
+\begin{align}
+ & a\mu(E_{a})\leqslant \int_{X}\phi\,d\mu \\
+\implies & \mu \{ x\in X:\phi(x)> a \} \leqslant  \frac{1}{a}\int_{X}\phi\,d\mu.
+\end{align}
+$$
