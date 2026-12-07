@@ -52,7 +52,6 @@ Let $G$ be the set of all matrices which preserve $\omega$, that is, for all $g\
 
 ---
 
-[!]
 
 
 

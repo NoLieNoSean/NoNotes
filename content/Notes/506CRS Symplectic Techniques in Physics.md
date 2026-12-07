@@ -5,6 +5,7 @@ time: 00:42
 tags:
   - MOC
   - STP
+draft: true
 ---
 CMI, Aug-Nov 2026, Alok Laddha
 
@@ -16,17 +17,15 @@ FROM #STP AND #Lecture
 SORT date ASC
 ```
 
-# Lectures
+---
 
-[[LEC STP 1]]
-[[LEC STP 2]]
-[[LEC STP 3]] 
-[[LEC STP 4]]
-[[LEC STP 5]]
-[[LEC STP 6]]
-[[LEC STP 7]]
-[[LEC STP 8]]
-[[LEC STP 9]]
-[[LEC STP 10]]
-%% unknown number of lectures %%
-[[LEC STP 10]]
+[@arnoldMathematicalMethodsClassical1989] 
+[@berndtIntroductionSymplecticGeometry] 
+	 appendix on Lie groups.
+[@cannasdasilvaLecturesSymplecticGeometry] 
+[@buhlerSymplecticToricManifolds] 
+[@ginzburgMomentMapsCobordisms] 
+
+Coadjoint orbits, Euler-Arnold equations, SU(2) theory, Heisenberg algebras
+
+![[-20261206173513910.jpg]]

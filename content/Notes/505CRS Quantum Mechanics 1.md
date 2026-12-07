@@ -5,6 +5,7 @@ time: 00:15
 tags:
   - MOC
   - QM1
+draft: true
 ---
 [[LEC QM1 1]]
 [[LEC QM 2]]
