@@ -74,13 +74,11 @@ Of course, this classifies the disconnected ones too, because it implies that ea
 
 # W28
 
-## [[PRE Lens spaces]]
+## [[PRE Lens spaces and their models]]
 
 ---
-
 # Questions
 
 - Quotient orbifold of $\mathbb{T}^{2}$ by $\pi/2$ rotation; relation of non-trivial orbits with cone points
 - Mapping torus of the torus resulting form the $\pi/2$ rotation. 
 - Mapping torus of $\begin{bmatrix}2 & 1 \\ 1 & 1\end{bmatrix}$. Is is Seifert Fibered?
-

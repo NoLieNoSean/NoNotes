@@ -19,6 +19,8 @@ SORT date ASC
 
 ---
 
+HP blog posts
+
 [@arnoldMathematicalMethodsClassical1989] 
 [@berndtIntroductionSymplecticGeometry] 
 	 appendix on Lie groups.

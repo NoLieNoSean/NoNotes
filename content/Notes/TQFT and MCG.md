@@ -7,3 +7,17 @@ tags:
 draft: true
 ---
 [@krishnaArithmeticityThinnessQuantum] 
+
+---
+
+MCG reference: [@farbPrimerMappingClass2012], [@wiltonMappingClassGroups]
+[[The Mapping Class Group]]
+
+---
+
+TQFT references:
+1. TASI: [@mooreTASILecturesTopological2025] 
+2. Lectures on TQFT: [@freedLecturesTopologicalQuantum]  
+3. Bordism: [@freedBORDISMOLDNEW] 
+4. Field theory: [@freedLecturesFieldTheory] 
+5. Quantum theory: [@freedQUANTUMTHEORYGEOMETRIC] 

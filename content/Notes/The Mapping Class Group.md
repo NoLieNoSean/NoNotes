@@ -9,8 +9,17 @@ tags:
 
 ^a39cc2
 
-> [!Proposition] #td
-> If $Y$ is metric, then the compact-open topology is the "topology of uniform convergence on compact sets", i.e., a sequence of functions converges in the compact-open topology iff it converges uniformly on every compact subset of $Y$. 
+> [!Proposition] 
+> If $Y$ is metric, then the compact-open topology is the "topology of uniform convergence on compact sets", i.e., a sequence of functions converges in the compact-open topology iff it converges uniformly on every compact subset of $X$. 
+> 
+> > [!Proof]-
+> > 
+> > Sketch: Suppose $\{ f_{n} \}\to f$. Let $K\subseteq X$ be compact. Fix $\epsilon> 0$. Cover $f(K)$ by $\epsilon/3$ balls as $f(K)=\bigcup_{i=1}^{n}B(x_{i}, \epsilon/3)$. Let 
+> > $$
+> > V=\bigcap_{i=1}^{n}  V(\overline{f^{-1}(B(x_{i}, \epsilon/3))\cap K}, B(x_{i}, 2\epsilon/3)).
+> > $$
+> > $V$ is an open neighborhood of $f$. It follows that there exists $N\in \mathbb{N}$ such that for all $n\geqslant N$, $|f(x)-f_{n}(x)|<\epsilon$ for $x\in K$. 
+> 
 
 > [!Proposition] #td 
 > Let $S$ be a surface. Path components of $\text{Homeo}(S)$ correspond to isotopy classes of $\text{Homeo}(S)$, where $\text{Homeo}(S)$ has the [[#^a39cc2|compact-open topology]]. 
@@ -78,6 +87,8 @@ A simple closed curve $c$ in a surface $S$ has a regular neighborhood: When $c$ 
 > 2. $f|_{N(c)}$ is the map of the annulus given by $f(e^{ 2i\pi\theta }, t)=(e^{ 2i\pi(\theta+t) }, t)$ for all $(e^{ 2i\pi\theta }, t)\in \mathbb{S}^{1}\times[0, 1]$. 
 > 
 > An analogous definition holds for **right Dehn twist**. 
+
+^cfb751
 
 Essentially, a Dehn twist cuts along a simple closed curve $c$, performs a full twist (to the left/right), and reglues along $c$.
 
