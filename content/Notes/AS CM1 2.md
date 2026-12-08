@@ -1,6 +1,8 @@
 ---
 id: "56"
 date: August 2024
+tags:
+  - assn
 ---
 ## 3.30
 ![[Pasted image 20240827163402.jpeg|300]]

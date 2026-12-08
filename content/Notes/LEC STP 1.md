@@ -5,6 +5,7 @@ time: 14:08
 tags:
   - STP
   - Lecture
+draft: true
 ---
 Guillemin-sternberg Symplectic techniques in the physics
 Annas da silva Lectures on symplectic geometry

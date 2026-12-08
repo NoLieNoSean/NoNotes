@@ -4,6 +4,7 @@ date: 2026-12-04
 time: 15:41
 tags:
   - GANA1
+  - assn
 ---
 
 > [!Exercise] 

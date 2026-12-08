@@ -4,6 +4,8 @@ date: 2026-12-06
 time: 07:49
 tags:
   - LIALG
+  - assn
+draft: true
 ---
 # Problem 1
 
@@ -15,13 +17,19 @@ We get a linear map $\rho:L\to \mathfrak{gl}(Z(\lambda))$ by extending the actio
 Since $\{ x, y, h \}$ is a basis of $L$, it suffices to check that their action respects the Lie bracket on every basis vector $v_{i}$. 
 
 $[\rho(h), \rho(y)]=\rho[h, y]$:
-$$\begin{aligned} h \cdot (y \cdot v_i) - y \cdot (h \cdot v_i) &= (i+1)\, h \cdot v_{i+1} - (\lambda - 2i)\, y \cdot v_i \\ &= (i+1)(\lambda - 2i - 2)v_{i+1} - (\lambda - 2i)(i+1)v_{i+1} \\ &= -2(i+1)v_{i+1} = (-2y) \cdot v_i. \end{aligned}$$
+$$
+\begin{aligned} h \cdot (y \cdot v_i) - y \cdot (h \cdot v_i) &= (i+1)\, h \cdot v_{i+1} - (\lambda - 2i)\, y \cdot v_i \\ &= (i+1)(\lambda - 2i - 2)v_{i+1} - (\lambda - 2i)(i+1)v_{i+1} \\ &= -2(i+1)v_{i+1} = (-2y) \cdot v_i. \end{aligned}
+$$
 
 $[\rho(h), \rho(x)]=\rho[h, x]$:
-$$\begin{aligned} h \cdot (x \cdot v_i) - x \cdot (h \cdot v_i) &= (\lambda - i + 1)\, h \cdot v_{i-1} - (\lambda - 2i)\, x \cdot v_i \\ &= (\lambda - i + 1)(\lambda - 2i + 2)v_{i-1} - (\lambda - 2i)(\lambda - i + 1)v_{i-1} \\ &= 2(\lambda - i + 1)v_{i-1} = (2x) \cdot v_i. \end{aligned}$$
+$$
+\begin{aligned} h \cdot (x \cdot v_i) - x \cdot (h \cdot v_i) &= (\lambda - i + 1)\, h \cdot v_{i-1} - (\lambda - 2i)\, x \cdot v_i \\ &= (\lambda - i + 1)(\lambda - 2i + 2)v_{i-1} - (\lambda - 2i)(\lambda - i + 1)v_{i-1} \\ &= 2(\lambda - i + 1)v_{i-1} = (2x) \cdot v_i. \end{aligned}
+$$
 
 $[\rho(x), \rho(y)]=\rho[x, y]$:
-$$\begin{aligned} x \cdot (y \cdot v_i) - y \cdot (x \cdot v_i) &= (i+1)\, x \cdot v_{i+1} - (\lambda - i + 1)\, y \cdot v_{i-1} \\ &= (i+1)(\lambda - i)v_i - i(\lambda - i + 1)v_i \\ &= (\lambda - 2i)v_i = h \cdot v_i. \end{aligned}$$
+$$
+\begin{aligned} x \cdot (y \cdot v_i) - y \cdot (x \cdot v_i) &= (i+1)\, x \cdot v_{i+1} - (\lambda - i + 1)\, y \cdot v_{i-1} \\ &= (i+1)(\lambda - i)v_i - i(\lambda - i + 1)v_i \\ &= (\lambda - 2i)v_i = h \cdot v_i. \end{aligned}
+$$
 
 Hence, $\rho$ is a Lie algebra homomorphism, making $Z(\lambda)$ and $L$-module. 
 

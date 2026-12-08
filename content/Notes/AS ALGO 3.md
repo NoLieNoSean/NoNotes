@@ -4,6 +4,7 @@ date: 2025-10-29
 time: 11:24
 tags:
   - ALGO
+  - assn
 ---
 # Problem 1
 

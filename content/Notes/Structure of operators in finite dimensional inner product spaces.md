@@ -79,7 +79,7 @@ However, if $A$ has all real eigenvalues, we can find real $U$ and $T$.
 # Spectral theorem for self-adjoint and normal operators
 
 > [!Theorem] Spectral theorem for self-adjoint matrices
-> Let $A=A^{*}$ be a self-adjoint operator in an inner product space $X$ ($X$ can be complex or real). Then all eigenvalues of $A$ are real, and there exists an orthonormal basis of eigenvalues of $A$ in $X$. 
+> Let $A=A^{*}$ be a self-adjoint operator in an inner product space $X$ ($X$ can be complex or real). Then all eigenvalues of $A$ are real, and there exists an orthonormal basis of eigenvectors of $A$ in $X$. 
 > 
 > In other words, $A$ can be represented as
 > $$
@@ -98,9 +98,9 @@ Therefore $A$ must satisfy $A^{*}A=AA^{*}$.
 > [!Definition]
 > An operator(matrix) $N$ is called **normal** if $N^{*}N=NN^{*}$. 
 
-Clearly, any self-adjoint operator ($A^{*}A=AA^{*}$) is normal. Also, any unitary operator is normal. 
+Clearly, any self-adjoint operator is normal. Also, any unitary operator is normal. 
 
-It turns out that normality is also sufficient to achieve unitary equivalence to a diagonal matrix:
+It turns out that normality is sufficient to achieve unitary equivalence to a diagonal matrix:
 
 > [!Theorem] Spectral theorem for normal operators
 > Any normal operator $N$ in a complex vector space has an orthonormal basis of eigenvectors. 
@@ -110,7 +110,6 @@ It turns out that normality is also sufficient to achieve unitary equivalence to
 > N=UDU^{*},
 > $$
 > where $U$ is unitary and $D$ is diagonal. 
-
 
 The following proposition gives a very useful characterization of normal operators:
 

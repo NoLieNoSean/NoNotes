@@ -6,6 +6,7 @@ tags:
   - GGT
   - Lecture
 desc: The Gromov-Hausdorff convergence I
+draft: true
 ---
 Let $X$ be a metric space. Let $A, B\subseteq X$ be compact. Define the Hausdorff distance $d_{H}(A, B)$ to be
 $$

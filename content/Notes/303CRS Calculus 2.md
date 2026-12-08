@@ -23,10 +23,7 @@ Intermezzo: [[203CRS Calculus 1|CAL 1]] review
 [[LEC CAL2 7]] ✅ Partitions of unity
 [[LEC CAL2 8]] ✅ Change of variables
 
-Stuff I rewrote about a year later:
-
-[[Differential Forms I]] 
-[[LEC CAL2 10]] 
+[[Differential Forms à la Spivak]]
 
 # Tutorials
 

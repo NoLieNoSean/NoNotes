@@ -8,6 +8,7 @@ tags:
 desc: geodesic and arc length for arbitrary metric spaces
 P1: true
 P2: true
+draft: false
 ---
 We define the notions of geodesic and arc length for arbitrary metric spaces. 
 

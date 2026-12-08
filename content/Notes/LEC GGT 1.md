@@ -6,6 +6,7 @@ tags:
   - GGT
   - Lecture
 desc: The poincare metric
+draft: true
 ---
 Gromov's essay?
 

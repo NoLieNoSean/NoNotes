@@ -52,6 +52,7 @@ Note:
 i
 ^d60470
 
+
 > [!Lemma] Alexander Trick
 > Suppose that $f:\mathbb{D}^{n}\to \mathbb{D}^{n}$ is a homeomorphism such that $f|_{\partial \mathbb{D}^{n}}$ is the identity. Then $f$ is isotopic to the identity. Specifically, the isotopy $H:\mathbb{D}^{n}\times I\to \mathbb{D}^{n}$ is given by
 > $$

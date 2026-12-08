@@ -4,6 +4,7 @@ date: 2026-01-26
 time: 13:08
 tags:
   - DEQN
+  - assn
 ---
 
 # Problem 1.4

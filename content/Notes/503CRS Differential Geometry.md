@@ -10,16 +10,17 @@ CMI, Aug-Nov 2026, Akashdeep Dey
 
 ---
 
+%% I have board pictures for all lectures %%
+
 ```dataview
-TABLE date AS "Date", desc AS "desc", P1 AS "P1", P2 AS "P2", pics
+TABLE date AS "Date", desc AS "desc", P1 AS "P1", P2 AS "P2"
 FROM #DGEO AND #Lecture 
 SORT date ASC
 ```
 
 
----
-
-[[AS DGT 1]]
-[[AS DGT 2]]
-[[AS DGT 3]]
-
+```dataview
+TABLE date AS "Date", desc AS "desc"
+FROM #DGEO AND #assn 
+SORT date ASC
+```

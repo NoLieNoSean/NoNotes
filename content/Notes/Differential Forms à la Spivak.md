@@ -4,7 +4,11 @@ date: 2026-08-05
 time: 19:00
 tags:
   - CAL2
+draft: true
 ---
+> [!Abstract]
+> Develops the theory of differential forms following [@spivakCalculusManifoldsModern1965].
+
 Let $V$ denote an $n$-dimensional $\mathbb{R}$-vector space. Denote its [[LEC ALG1 20#^c12cc3|dual space]] by $V^{*}$. Let $v_{1}, \dots, v_{n}$ be a basis for $V$, and let $\varphi_{1}, \dots, \varphi_{n}$ be the corresponding dual basis. Denote homogeneous components of the [[LEC ALG4 13#^e1cc97|tensor algebra]] $TV^{*}$ by $V^{*\otimes k}$ for $k\geqslant 1$, elements of which we call **$k$-tensors**. 
 
 > [!Recall]
@@ -64,7 +68,7 @@ $$
 ^fab235
 
 
-Two things to note here. First, observe that [[#^fab235]] provides a canonical embedding of graded vector spaces:
+Two things to note here. First, observe that [[Differential Forms à la Spivak#^fab235]] provides a canonical embedding of graded vector spaces:
 $$
 i:\bigoplus_{m}\Lambda^{m}V^{*}\hookrightarrow\bigoplus_{m}V^{*\otimes m}=T(V).
 $$
@@ -79,7 +83,7 @@ i_{k}(\varphi_{i_{1}}\wedge \dots \wedge \varphi_{i_{k}}) & =\text{Alt}(i_{p}(\v
 $$
 works, since $\text{Alt}(\varphi_{i_{1}}\otimes \dots \otimes \varphi_{i_{k}})  =\text{Alt}(\text{Alt}(\varphi_{i_{1}}\otimes \dots \otimes \varphi_{i_{p}})\otimes \text{Alt}(\varphi_{i_{p+1}}\otimes \dots \otimes \varphi_{i_{k}}))$ (this is easily verified by a computation).
 
-We are not done yet, however, since there is a small price to pay if we choose to proceed with the identification [[Differential Forms I#^fab235]]: the familiar coordinate formulas acquire factorials. For example, 
+We are not done yet, however, since there is a small price to pay if we choose to proceed with the identification [[Differential Forms à la Spivak#^fab235]]: the familiar coordinate formulas acquire factorials. For example, 
 $$
 dx^i\wedge dx^j =\frac12\left(dx^i\otimes dx^j-dx^j\otimes dx^i\right) , 
 
@@ -88,7 +92,7 @@ so
 $$
 (dx^i\wedge dx^j)(e_i,e_j)=\frac12,  
 $$
-rather than $1$. This isn't ideal, because it makes every determinant formula come with compensating factorials. So we rescale the identification in each degree by $k!$, obtaining the convention used by @spivakCalculusManifoldsModern1965:
+rather than $1$. This isn't ideal, because it makes every determinant formula come with compensating factorials. So we rescale the identification in each degree by $k!$, obtaining the convention used by [@spivakCalculusManifoldsModern1965]:
 $$
 i_{k}(\varphi_{i_{1}}\wedge\dots \wedge\varphi_{i_{k}}):=k!\text{Alt}(\varphi_{i_{1}}\otimes \dots \otimes \varphi_{i_{k}}).
 $$

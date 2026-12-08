@@ -4,6 +4,7 @@ date: 2026-05-10
 time: 11:38
 tags:
   - CANA
+  - assn
 ---
 # Part 1
 

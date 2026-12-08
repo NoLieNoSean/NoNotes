@@ -5,4 +5,5 @@ time: 17:00
 tags:
   - Lecture
   - STP
+draft: true
 ---

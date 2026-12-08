@@ -7,6 +7,7 @@ tags:
   - GGT
 desc: Group actions on metric spaces
 P1: true
+draft: false
 ---
 
 # Proper actions

@@ -6,6 +6,7 @@ tags:
   - Lecture
   - GGT
 desc: Curvature of H
+draft: true
 ---
 Aim: $\mathbb{H}$ has constant curvature $-1$. 
 

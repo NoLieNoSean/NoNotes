@@ -8,9 +8,14 @@ draft: true
 ---
 [@krishnaArithmeticityThinnessQuantum] 
 
+Lie groups: [@hallLieGroupsLie2003] 
+
+[[Matrix Lie groups]]
+
 ---
 
 MCG reference: [@farbPrimerMappingClass2012], [@wiltonMappingClassGroups]
+
 [[The Mapping Class Group]]
 
 ---

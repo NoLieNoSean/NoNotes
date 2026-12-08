@@ -4,6 +4,7 @@ date: 2026-02-27
 time: 17:51
 tags:
   - CANA
+  - assn
 ---
 Let $\omega_{1}, \omega_{2}\in \mathbb{C}$ be linearly independent over $\mathbb{R}$ and let $L=\{ m\omega_{1}+n\omega_{2}:m, n\in \mathbb{Z} \}$ be the lattice they generate. 
 

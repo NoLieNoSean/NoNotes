@@ -1,6 +1,8 @@
 ---
 id: "23"
 date: August 2025
+tags:
+  - assn
 ---
 
 

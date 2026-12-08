@@ -6,6 +6,7 @@ tags:
   - LIALG
   - Lecture
 desc: Root space decomposition
+draft: false
 ---
 Recall [[LEC LIALG 12#^ea6750]]. Let $L$ be a semisimple Lie algebra. Since that the adjoint representation of $L$ is faithful, we can work with the linear Lie algebra $\text{ad}(L)$ in place of $L$. Denote the killing form of $L$ by $\kappa$. By [[LEC LIALG 11#^9b6615]], $\kappa$ is nondegenerate. 
 

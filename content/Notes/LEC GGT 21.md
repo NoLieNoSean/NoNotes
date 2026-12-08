@@ -5,6 +5,7 @@ time: 12:16
 tags:
   - Lecture
   - GGT
+draft: true
 ---
 [!Theorem] @bridsonMetricSpacesNonpositive1999 I.8.32
 

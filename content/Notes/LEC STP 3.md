@@ -5,6 +5,7 @@ time: 15:39
 tags:
   - STP
   - Lecture
+draft: true
 ---
 Let $G$ be a Lie group. 
 Let $\mathscr{G}=\text{Lie}(G)=T_{e}G$. 

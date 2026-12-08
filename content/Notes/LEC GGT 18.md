@@ -6,4 +6,5 @@ tags:
   - Lecture
   - GGT
 desc: Growth and rigidity
+draft: true
 ---

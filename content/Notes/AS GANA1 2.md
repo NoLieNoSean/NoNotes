@@ -4,6 +4,7 @@ date: 2026-12-02
 time: 08:18
 tags:
   - GANA1
+  - assn
 ---
 # Problem 1
 

@@ -5,6 +5,7 @@ time: 15:42
 tags:
   - STP
   - Lecture
+draft: true
 ---
 Let $V$ be a real vector space of dimension $N$ with a bilinear form $\omega V\times V\to \mathbb{R}$ with
 1. $\omega(u, v)=-\omega(v, u)$

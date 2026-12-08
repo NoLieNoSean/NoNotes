@@ -6,6 +6,7 @@ tags:
   - GGT
   - Lecture
 desc: the ping-pong method for producing free subgroups, its applying it to linear groups, particularly SL2(C) / PSL2(C), as part of the proof of the Tits alternative.
+draft: true
 ---
 
 # Ping pong lemma

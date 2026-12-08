@@ -4,6 +4,7 @@ date: 2026-02-10
 time: 13:28
 tags:
   - TOP
+  - assn
 ---
 > [!Exercise] @munkresTopology2000 Exr 17.13
 > Show that $X$ is Hausdorff iff the diagonal $\Delta=\{ x \times x:x\in X \}$ is closed in $X \times X$. 

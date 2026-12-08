@@ -6,6 +6,7 @@ tags:
   - Lecture
   - GGT
 desc: End spaces
+draft: true
 ---
 Let $X$ be a topological space. We say that a ray $r:[0, \infty)\to X$ is proper if the map $r$ is proper. 
 

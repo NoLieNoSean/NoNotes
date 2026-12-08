@@ -6,4 +6,5 @@ tags:
   - Lecture
   - GGT
 desc: The Gromov-Hausdorff convergence II
+draft: true
 ---

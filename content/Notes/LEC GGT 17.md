@@ -6,6 +6,7 @@ tags:
   - GGT
   - Lecture
 desc: Quasi Isometries, some invariants
+draft: true
 ---
 # Quasi-isometries
 

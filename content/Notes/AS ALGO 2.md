@@ -1,6 +1,7 @@
 ---
 tags:
   - ALGO
+  - assn
 date: 2025-10-02
 time: 19:23
 id: "14"

@@ -3,6 +3,8 @@ id: "582"
 date: 2026-10-08
 time: 22:56
 tags:
+  - GANA1
+  - assn
 ---
 # Problem 1
 

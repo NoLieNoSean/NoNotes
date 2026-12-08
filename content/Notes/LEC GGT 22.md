@@ -6,6 +6,7 @@ tags:
   - Lecture
   - GGT
 desc: CAT(k)-spaces
+draft: false
 ---
 # Model spaces
 

@@ -1,6 +1,7 @@
 ---
 tags:
   - DMAT
+  - assn
 date: 2025-02-26
 time: 18:00
 draft: false

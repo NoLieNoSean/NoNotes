@@ -3,6 +3,9 @@ id: "515"
 date: 2026-08-11
 time: 10:34
 tags:
+  - QM1
+  - Lecture
+draft: true
 ---
 References: Laudau (good intro), Weinberg (lectures on QM)
 

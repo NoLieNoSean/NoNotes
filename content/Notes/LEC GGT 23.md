@@ -6,6 +6,7 @@ tags:
   - Lecture
   - GGT
 desc: Isometries of CAT(0) spaces
+draft: true
 ---
 We've seen ([[CAT-(k) spaces#^d85d84]]) the isometry groups of the model spaces. We now study the isometry groups of arbitrary $\text{CAT}(0)$ spaces. 
 # Individual Isometries

@@ -2,7 +2,7 @@
 id: "440"
 date: 2026-03-27
 time: 16:28
-tags:
+tags: assn
 ---
 Follows @tuIntroductionManifolds2011 §2. 
 

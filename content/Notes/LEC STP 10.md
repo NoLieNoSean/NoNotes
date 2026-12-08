@@ -5,6 +5,7 @@ time: 15:49
 tags:
   - Lecture
   - STP
+draft: true
 ---
 # Symplectic reduction and moment polytope
 

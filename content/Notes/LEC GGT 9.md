@@ -7,6 +7,7 @@ tags:
   - Lecture
 desc: Length spaces
 P1: true
+draft: true
 ---
 
 # Length spaces
